@@ -1,0 +1,82 @@
+.button {
+  height: 30px;
+  width: 200px;
+  display: flex;
+  gap: 10px;
+  background: transparent;
+  border: none;
+  position: relative;
+  overflow: hidden;
+  justify-content: center;
+  align-items: center;
+}
+.button .fa-solid {
+  color: rgb(255, 255, 255);
+}
+.button p {
+  color: rgb(0, 0, 0);
+  transition: 0.5s;
+}
+.button::before {
+  content: "";
+  transform: skew(-30deg) translateX(-34%);
+  height: 100%;
+  width: 30%;
+  background-color: orangered;
+  position: absolute;
+  transition: 0.5s;
+  top: 0;
+  z-index: -3;
+  left: 0;
+}
+.button:hover::before {
+  width: 160%;
+}
+.button:hover p {
+  color: aliceblue;
+}
+.button:hover .fa-solid {
+  color: aliceblue;
+  transform: translateX(950%);
+}
+.btn2 {
+  height: 40px;
+  width: 170px;
+  display: flex;
+  gap: 10px;
+  background: transparent;
+  border: none;
+  position: relative;
+  overflow: hidden;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10%;
+  border: 2px solid black;
+  transition: width 0.5s ease 0.2s;
+}
+.btn2::before {
+  content: "";
+  transform: skew(30deg) scaleX(0);
+  height: 100%;
+  width: 80%;
+  background-color: rgba(12, 12, 12, 0.459);
+  position: absolute;
+  transition: 0.5s;
+  top: 0;
+  z-index: -3;
+}
+.btn2:hover::before {
+  transform: skew(30deg) scaleX(1);
+}
+.btn2:hover {
+  width: 190px;
+}
+.btn2 .fa-solid {
+  color: rgb(7, 7, 7);
+  opacity: 0;
+  transition: 0.5s;
+}
+
+.btn2:hover .fa-solid {
+  opacity: 1;
+}
